@@ -1,0 +1,39 @@
+{
+  "Normal çalışma": {
+    "error": 0.001650432008318603,
+    "threshold": 0.05870640277862549,
+    "is_anomaly": 0
+  },
+  "Aşırı sıcaklık": {
+    "error": 4.351694107055664,
+    "threshold": 0.05870640277862549,
+    "is_anomaly": 1
+  },
+  "Yüksek titreşim": {
+    "error": 6.594274520874023,
+    "threshold": 0.05870640277862549,
+    "is_anomaly": 1
+  },
+  "Negatif motor devri": {
+    "hata": "Motor_RPM negatif olamaz: -500.0"
+  },
+  "Eksik sensör": {
+    "hata": "Eksik sensör bilgisi: Pressure"
+  },
+  "Metin girişi": {
+    "hata": "Current sayısal olmalı, girilen: 'yüksek'"
+  },
+  "Tümü sıfır": {
+    "hata": "Tüm sensörler sıfır: sensör/bağlantı arızası olabilir, ölçümü kontrol edin"
+  },
+  "Makine 1 (farklı not)": {
+    "error": 0.001650432008318603,
+    "threshold": 0.05870640277862549,
+    "is_anomaly": 0
+  },
+  "Makine 2 (farklı not)": {
+    "error": 0.001650432008318603,
+    "threshold": 0.05870640277862549,
+    "is_anomaly": 0
+  }
+}
